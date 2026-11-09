@@ -1,0 +1,8 @@
+# Presses toggle; holds and releases do not.
+start 1791273600 # 2026-10-06 08:00:00 UTC
+0 21.5 40 0x0
+2 21.5 40 0x1
+4 91.0 50 0x0
+5 91.0 50 0x1
+6 -12.3 0 0xF
+7 0 100 0x0

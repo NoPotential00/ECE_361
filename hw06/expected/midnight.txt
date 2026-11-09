@@ -1,0 +1,5 @@
+2027-02-28 23:59:58 temp=0.0 rh=25.0 switches=0xA pressed=0xA leds=0xA
+2027-02-28 23:59:59 temp=0.0 rh=25.0 switches=0xA pressed=0x0 leds=0xA
+2027-03-01 00:00:00 temp=100.0 rh=75.0 switches=0xF pressed=0x5 leds=0xF
+2027-03-01 00:00:01 temp=100.0 rh=75.0 switches=0x5 pressed=0x0 leds=0xF
+2027-03-01 00:00:02 temp=91.0 rh=40.0 switches=0xA pressed=0xA leds=0x5

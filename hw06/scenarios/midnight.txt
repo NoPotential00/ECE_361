@@ -1,0 +1,6 @@
+# Calendar crosses February into March (non-leap year).
+start 1803859198
+0 0 25 0xA
+2 100 75 0xF
+3 100 75 0x5
+4 91 40 0xA
