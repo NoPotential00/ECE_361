@@ -67,8 +67,3 @@ returns failure if any test fails. [regress.sh](regress.sh) on Linux and
 traces with checked-in expectations: held/repeated/simultaneous switches,
 sensor thresholds, and the UTC February-to-March midnight rollover.
 Expected traces were calculated independently of the replay executable.
-
-For the Shine, practice explaining why conversion rounds before threshold
-comparisons, why both reads must succeed before assigning a reading, why
-`now & ~before` detects presses, and why LED writes use read-modify-write.
-The optional ungraded project integration is left for a separate step.
