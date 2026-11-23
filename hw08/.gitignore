@@ -1,0 +1,8 @@
+*.pdf
+treestats
+treestats.exe
+tests/test_bst
+tests/test_bst.exe
+tests/test_remove
+tests/test_remove.exe
+crash_tmp/crash
