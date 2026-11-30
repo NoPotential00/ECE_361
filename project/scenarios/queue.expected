@@ -1,0 +1,11 @@
+2026-10-06 08:00:00 state=RAMP temp=20.0 rh=40.0 leds=0x3 status=0x00000039
+2026-10-06 08:00:01 state=COOL temp=20.0 rh=40.0 leds=0x2 status=0x00000033
+2026-10-06 08:00:02 state=COOL temp=20.0 rh=40.0 leds=0x2 status=0x00000033
+2026-10-06 08:00:03 state=COOL temp=20.0 rh=40.0 leds=0x2 status=0x00000033
+2026-10-06 08:00:04 state=COOL temp=20.0 rh=40.0 leds=0x2 status=0x00000033
+2026-10-06 08:00:05 state=COOL temp=20.0 rh=40.0 leds=0x2 status=0x00000033
+2026-10-06 08:00:06 state=COOL temp=20.0 rh=40.0 leds=0x2 status=0x00000033
+2026-10-06 08:00:07 state=COOL temp=20.0 rh=40.0 leds=0x2 status=0x00000013
+2026-10-06 08:00:08 state=COOL temp=20.0 rh=40.0 leds=0x2 status=0x00000013
+2026-10-06 08:00:09 state=COOL temp=20.0 rh=40.0 leds=0x2 status=0x00000013
+2026-10-06 08:00:10 state=COOL temp=20.0 rh=40.0 leds=0x2 status=0x00000013

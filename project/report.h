@@ -1,7 +1,6 @@
 #ifndef REPORT_H
 #define REPORT_H
-/* Report the total time and percentage of time spent in each kiln state. */
-
-
-
+#include <stdio.h>
+#include "store.h"
+int report_print(const store_t *store, FILE *out);
 #endif

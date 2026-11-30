@@ -28,8 +28,7 @@ int store_find(const store_t *store, state_t state, time_t timestamp,
                record_t *out);
 void store_walk(const store_t *store, store_visit_fn visit, void *context);
 size_t store_count(const store_t *store);
-/* Temporary flat-array convention: 0 empty, 1 nonempty.
- * The tree implementation will return its actual height in nodes. */
+/* Height in nodes: empty 0, leaf 1. */
 size_t store_height(const store_t *store);
 void store_destroy(store_t *store);
 

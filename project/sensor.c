@@ -4,7 +4,8 @@
 #include "iom361_r4.h"
 
 
-int sensor_read(uint32_t *base, float *temp_c, float *rh_pct) {
+int sensor_read(uint32_t *base, time_t timestamp, reading_t *reading) {
+    if (!reading) return 1;
     // Implementation for reading sensor values
     int rc;
     
@@ -21,7 +22,8 @@ int sensor_read(uint32_t *base, float *temp_c, float *rh_pct) {
     float temperature = raw_temp / 1048576.0f * 200.0f - 50.0f;
     float humidity = raw_humidity / 1048576.0f * 100.0f;
     
-    *temp_c = roundf(temperature * 10.0f) / 10.0f;
-    *rh_pct = roundf(humidity * 10.0f) / 10.0f;
+    reading->timestamp = timestamp;
+    reading->temp_c = roundf(temperature * 10.0f) / 10.0f;
+    reading->rh_pct = roundf(humidity * 10.0f) / 10.0f;
     return 0;
 }

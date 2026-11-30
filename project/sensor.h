@@ -10,6 +10,6 @@ typedef struct {
     float rh_pct;    /* Relative humidity in percent. */
 } reading_t;
 
-int sensor_read(uint32_t *base, float *temp_c, float *rh_pct);
+int sensor_read(uint32_t *base, time_t timestamp, reading_t *reading);
 
 #endif

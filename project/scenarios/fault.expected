@@ -1,0 +1,5 @@
+2026-10-06 08:00:00 state=RAMP temp=20.0 rh=40.0 leds=0x3 status=0x00000019
+2026-10-06 08:00:01 state=FAULT temp=98.1 rh=40.0 leds=0x2 status=0x00000014
+2026-10-06 08:00:02 state=FAULT temp=99.0 rh=40.0 leds=0x2 status=0x00000014
+2026-10-06 08:00:03 state=FAULT temp=97.0 rh=40.0 leds=0x2 status=0x00000014
+2026-10-06 08:00:04 state=IDLE temp=97.0 rh=40.0 leds=0x2 status=0x00000010

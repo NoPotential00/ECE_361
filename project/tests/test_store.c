@@ -35,7 +35,15 @@ int main(void) {
     assert(store_find(store, IDLE, 0, &out) == 1);
     assert(out.status == 123);
 
-    /* Reverse insertion exercises shifting and repeated array growth. */
+    assert(store_insert(store, &a) == 0);
+    assert(store_count(store) == 1 && store_height(store) == 1);
+    assert(store_insert(store, &b) == 0);
+    assert(store_count(store) == 2 && store_height(store) == 2);
+    store_destroy(store);
+    store = store_create();
+    assert(store != NULL);
+
+    /* Reverse insertion exercises the unbalanced tree. */
     for (int i = 99; i >= 0; i--) {
         record_t record = {
             .reading = {.timestamp = i, .temp_c = 95.0f, .rh_pct = 10.0f},
@@ -45,7 +53,7 @@ int main(void) {
         assert(store_insert(store, &record) == 0);
         assert(store_count(store) == (size_t)(100 - i));
     }
-    assert(store_height(store) == 1); /* Temporary array convention. */
+    assert(store_height(store) > 1 && store_height(store) <= 100);
     for (int i = 0; i < 100; i++) {
         assert(store_find(store, (state_t)(i % 5), i, &out) == 0);
         assert(out.status == (uint32_t)i);
